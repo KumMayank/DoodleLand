@@ -2,7 +2,7 @@
 
 **"Imagine It. Draw It. Color It. Make It Magical!"**
 
-DoodleLand is a colorful, ad-free, browser-based art and painting application built for children aged 3–12 using React, Vite, Tailwind CSS, Framer Motion, Lucide React, and the HTML5 Canvas API.
+DoodleLand is a colorful, ad-free, browser-based art and painting application built for children aged 3–12 using React, Vite, Tailwind CSS, Framer Motion, Lucide React, and the HTML5 Canvas API
 
 ## Features
 
